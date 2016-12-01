@@ -22,4 +22,4 @@ We have also given different ways of getting the information via text. We have p
 
 ## Web Services
 
-We have implemented a basic REST web service.
+We have implemented a basic `REST` web service.
