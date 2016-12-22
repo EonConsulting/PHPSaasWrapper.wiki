@@ -1,5 +1,6 @@
 #Templating API Responses
 
+##Setting up the template
 We have provided a handy method for providing templates to render on use of an API endpoint.
 
 First, take note of the lowest endpoint name.
@@ -65,4 +66,13 @@ So if you created a template to render a course called `_course.blade.php`, then
 ````
 'templates' => [
     'courses' => '_course',
+````
+
+##Getting data inside of the template
+
+The data passed from the api will be passed through in a variable called `$response`. So if your API passed through a name and email with each item, access them like this:
+
+````
+$name = $request->name;
+$email = $request->email;
 ````
