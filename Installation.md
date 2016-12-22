@@ -45,7 +45,7 @@ Inside of the `psr-4` tag, load the following:
 
 ````
 
-### Step 2.4 - Use as a global function instead of by namespace (Optional) 
+### Step 2.4 - Use as a global function instead of by namespace
 
 Under the `psr-4` but still inside of the `autoload` if the array `files` does not exist, create it like this:
 
@@ -124,7 +124,7 @@ Let's see this in action. Go to `routes/web.php` and where it says `return view(
 
 echo PHPSaasWrapper::output(); 
 // or
-echo phpsaaswrapper()->output(); // if you did step 2.4
+echo phpsaaswrapper()->output();
  
  ````
  
